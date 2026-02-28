@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!--
+  Project: ROM Library Catalog
+  Author: Hiran Borba
+  Date: Nov 11, 2025
+  Release version: 1.0.0
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A browser-based application to catalog and organize a personal ROM collection using metadata only."
+    />
+    <meta name="author" content="Hiran Borba" />
+    <meta name="version" content="1.0.0" />
+    <title>ROM Library Catalog</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">Version 1.0.0</p>
+        <h1>ROM Library Catalog</h1>
+        <p class="hero-copy">
+          Organize a personal ROM collection with metadata only. Search fast,
+          filter by platform, mark favorites, and move your catalog with JSON.
+        </p>
+      </header>
+
+      <main>
+        <section class="panel controls-panel" aria-labelledby="controls-heading">
+          <div class="panel-heading">
+            <h2 id="controls-heading">Library Controls</h2>
+            <p>Refine the catalog and manage your local metadata.</p>
+          </div>
+
+          <div class="controls-grid">
+            <label class="field">
+              <span>Search Games</span>
+              <input
+                id="search-input"
+                type="search"
+                placeholder="Search by title, genre, publisher, or platform"
+                autocomplete="off"
+              />
+            </label>
+
+            <label class="field">
+              <span>Platform Filter</span>
+              <select id="platform-filter" aria-label="Filter by platform">
+                <option value="all">All Platforms</option>
+              </select>
+            </label>
+
+            <label class="toggle">
+              <input id="favorites-only" type="checkbox" />
+              <span>Show favorites only</span>
+            </label>
+          </div>
+
+          <div class="actions-row">
+            <button id="export-button" class="button button-primary" type="button">
+              Export JSON
+            </button>
+            <label class="button button-secondary file-trigger" for="import-input">
+              Import JSON
+            </label>
+            <input id="import-input" type="file" accept=".json,application/json" />
+          </div>
+        </section>
+
+        <section class="panel stats-panel" aria-labelledby="stats-heading">
+          <div class="panel-heading">
+            <h2 id="stats-heading">Library Snapshot</h2>
+            <p>These values update in real time as filters change.</p>
+          </div>
+
+          <div class="stats-grid" id="stats-grid" aria-live="polite">
+            <article class="stat-card">
+              <span class="stat-label">Visible Games</span>
+              <strong id="visible-count">0</strong>
+            </article>
+            <article class="stat-card">
+              <span class="stat-label">Total Games</span>
+              <strong id="total-count">0</strong>
+            </article>
+            <article class="stat-card">
+              <span class="stat-label">Favorites</span>
+              <strong id="favorite-count">0</strong>
+            </article>
+            <article class="stat-card">
+              <span class="stat-label">Platforms</span>
+              <strong id="platform-count">0</strong>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel catalog-panel" aria-labelledby="catalog-heading">
+          <div class="panel-heading">
+            <h2 id="catalog-heading">Game Catalog</h2>
+            <p id="results-label">Loading library data...</p>
+          </div>
+
+          <div id="game-list" class="game-grid" aria-live="polite"></div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Author: Hiran Borba</p>
+        <p>Date: Nov 11, 2025</p>
+        <p>Release version: 1.0.0</p>
+        <p>Metadata only. No ROM files are distributed by this project.</p>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "project": "ROM Library Catalog",
+    "author": "Hiran Borba",
+    "date": "Nov 11, 2025",
+    "version": "1.0.0",
+    "disclaimer": "Metadata only. No ROM files are distributed."
+  },
+  "games": [
+    {
+      "id": 1,
+      "title": "Chrono Trigger",
+      "platform": "SNES",
+      "genre": "RPG",
+      "year": 1995,
+      "publisher": "Square",
+      "status": "Completed",
+      "favorite": true
+    },
+    {
+      "id": 2,
+      "title": "Sonic the Hedgehog 2",
+      "platform": "Genesis",
+      "genre": "Platformer",
+      "year": 1992,
+      "publisher": "Sega",
+      "status": "Backlog",
+      "favorite": false
+    },
+    {
+      "id": 3,
+      "title": "The Legend of Zelda: The Minish Cap",
+      "platform": "Game Boy Advance",
+      "genre": "Action Adventure",
+      "year": 2004,
+      "publisher": "Nintendo",
+      "status": "Playing",
+      "favorite": true
+    },
+    {
+      "id": 4,
+      "title": "Metal Slug X",
+      "platform": "Neo Geo",
+      "genre": "Run and Gun",
+      "year": 1999,
+      "publisher": "SNK",
+      "status": "Backlog",
+      "favorite": false
+    },
+    {
+      "id": 5,
+      "title": "Castlevania: Symphony of the Night",
+      "platform": "PlayStation",
+      "genre": "Action RPG",
+      "year": 1997,
+      "publisher": "Konami",
+      "status": "Completed",
+      "favorite": true
+    },
+    {
+      "id": 6,
+      "title": "Mario Kart DS",
+      "platform": "Nintendo DS",
+      "genre": "Racing",
+      "year": 2005,
+      "publisher": "Nintendo",
+      "status": "Backlog",
+      "favorite": false
+    },
+    {
+      "id": 7,
+      "title": "Pokemon Emerald",
+      "platform": "Game Boy Advance",
+      "genre": "RPG",
+      "year": 2004,
+      "publisher": "Nintendo",
+      "status": "Playing",
+      "favorite": true
+    },
+    {
+      "id": 8,
+      "title": "Street Fighter III: 3rd Strike",
+      "platform": "Arcade",
+      "genre": "Fighting",
+      "year": 1999,
+      "publisher": "Capcom",
+      "status": "Backlog",
+      "favorite": false
+    }
+  ]
+}
